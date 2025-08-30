@@ -1,0 +1,1 @@
+A => A.code === "invalid_type" && A.expected === "boolean"

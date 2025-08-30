@@ -1,0 +1,1 @@
+class M8B extends Error {}

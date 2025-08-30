@@ -1,0 +1,1 @@
+A => E0B.safeParse(A).success

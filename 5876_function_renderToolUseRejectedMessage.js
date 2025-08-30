@@ -1,0 +1,3 @@
+renderToolUseRejectedMessage() {
+    return null;
+  }

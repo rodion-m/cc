@@ -1,0 +1,1 @@
+(A, B, Q) => B.has(A) ? b2B("Cannot add the same private member more than once") : B instanceof WeakSet ? B.add(A) : B.set(A, Q)

@@ -1,0 +1,3 @@
+postprocess(A) {
+    return A;
+  }

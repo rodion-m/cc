@@ -1,0 +1,1 @@
+() => !process.env.CLAUDE_CODE_USE_BEDROCK && !process.env.CLAUDE_CODE_USE_VERTEX && !process.env.DISABLE_BUG_COMMAND && !process.env.CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC

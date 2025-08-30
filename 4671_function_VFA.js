@@ -1,0 +1,5 @@
+function VFA() {
+  return {
+    not: {}
+  };
+}

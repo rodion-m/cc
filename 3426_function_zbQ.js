@@ -1,0 +1,1 @@
+A => typeof A === "object" && A !== null && typeof A[Symbol.asyncIterator] === "function"

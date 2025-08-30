@@ -1,0 +1,1 @@
+A => !Buffer.isBuffer(A) && ArrayBuffer.isView(A)

@@ -1,0 +1,1 @@
+class Ok1 extends aI {}

@@ -1,0 +1,3 @@
+isOpenWorld() {
+    return false;
+  }

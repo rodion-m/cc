@@ -1,0 +1,1 @@
+class _$B extends k$B {}

@@ -1,0 +1,3 @@
+read() {
+    return null;
+  }

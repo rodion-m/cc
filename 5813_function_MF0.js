@@ -1,0 +1,1 @@
+A => new TextDecoder("utf-8").decode(A)

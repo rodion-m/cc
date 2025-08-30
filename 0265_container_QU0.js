@@ -1,0 +1,1 @@
+class QU0 extends VG1 {}

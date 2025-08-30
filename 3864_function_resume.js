@@ -1,0 +1,3 @@
+resume() {
+    return this[Wi]();
+  }

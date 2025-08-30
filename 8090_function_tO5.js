@@ -1,0 +1,1 @@
+A => `Missing ${A} property in key`

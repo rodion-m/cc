@@ -1,0 +1,1 @@
+A => [A, Reflect.getOwnPropertyDescriptor(fbQ, A)]

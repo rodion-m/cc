@@ -1,0 +1,1 @@
+A => Qe(A) === 6 && !A.includes("[") && !A.includes("]")

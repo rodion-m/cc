@@ -1,0 +1,1 @@
+A => typeof Promise !== "undefined" && A instanceof Promise

@@ -1,0 +1,54 @@
+zi0 => {
+  Object.defineProperty(zi0, "__esModule", {
+    value: true
+  });
+  var DR = j9();
+  var Fi0 = EA();
+  var lMQ = wl0();
+  var pMQ = Nl0();
+  var iMQ = Ml0();
+  var nMQ = Tl0();
+  var aMQ = jl0();
+  var sMQ = _l0();
+  var rMQ = bl0();
+  var oMQ = hl0();
+  var Vi0 = tp0();
+  var Yp1 = Ii0();
+  var Ki0 = vV1();
+  var bV1 = sl();
+  var Hi0 = Bp1();
+  var tMQ = Xi0();
+  zi0.IdleTransaction = DR.IdleTransaction;
+  zi0.Span = DR.Span;
+  zi0.SpanStatus = DR.SpanStatus;
+  zi0.Transaction = DR.Transaction;
+  zi0.extractTraceparentData = DR.extractTraceparentData;
+  zi0.getActiveTransaction = DR.getActiveTransaction;
+  zi0.hasTracingEnabled = DR.hasTracingEnabled;
+  zi0.spanStatusfromHttpCode = DR.spanStatusfromHttpCode;
+  zi0.startIdleTransaction = DR.startIdleTransaction;
+  zi0.TRACEPARENT_REGEXP = Fi0.TRACEPARENT_REGEXP;
+  zi0.stripUrlQueryAndFragment = Fi0.stripUrlQueryAndFragment;
+  zi0.Express = lMQ.Express;
+  zi0.Postgres = pMQ.Postgres;
+  zi0.Mysql = iMQ.Mysql;
+  zi0.Mongo = nMQ.Mongo;
+  zi0.Prisma = aMQ.Prisma;
+  zi0.GraphQL = sMQ.GraphQL;
+  zi0.Apollo = rMQ.Apollo;
+  zi0.lazyLoadedNodePerformanceMonitoringIntegrations = oMQ.lazyLoadedNodePerformanceMonitoringIntegrations;
+  zi0.BROWSER_TRACING_INTEGRATION_ID = Vi0.BROWSER_TRACING_INTEGRATION_ID;
+  zi0.BrowserTracing = Vi0.BrowserTracing;
+  zi0.browserTracingIntegration = Yp1.browserTracingIntegration;
+  zi0.startBrowserTracingNavigationSpan = Yp1.startBrowserTracingNavigationSpan;
+  zi0.startBrowserTracingPageLoadSpan = Yp1.startBrowserTracingPageLoadSpan;
+  zi0.defaultRequestInstrumentationOptions = Ki0.defaultRequestInstrumentationOptions;
+  zi0.instrumentOutgoingRequests = Ki0.instrumentOutgoingRequests;
+  zi0.addClsInstrumentationHandler = bV1.addClsInstrumentationHandler;
+  zi0.addFidInstrumentationHandler = bV1.addFidInstrumentationHandler;
+  zi0.addLcpInstrumentationHandler = bV1.addLcpInstrumentationHandler;
+  zi0.addPerformanceInstrumentationHandler = bV1.addPerformanceInstrumentationHandler;
+  zi0.addTracingHeadersToFetchRequest = Hi0.addTracingHeadersToFetchRequest;
+  zi0.instrumentFetchRequest = Hi0.instrumentFetchRequest;
+  zi0.addExtensionMethods = tMQ.addExtensionMethods;
+}

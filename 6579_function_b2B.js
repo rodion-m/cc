@@ -1,0 +1,3 @@
+A => {
+  throw TypeError(A);
+}

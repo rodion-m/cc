@@ -1,0 +1,3 @@
+parseRootPath(A) {
+    return "/";
+  }

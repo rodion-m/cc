@@ -1,0 +1,1 @@
+class LQ extends Error {}

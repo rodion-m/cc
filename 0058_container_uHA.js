@@ -1,0 +1,1 @@
+class uHA extends cX9 {}

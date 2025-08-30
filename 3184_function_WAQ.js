@@ -1,0 +1,1 @@
+A => JX1(A) && rH(A.pipe)

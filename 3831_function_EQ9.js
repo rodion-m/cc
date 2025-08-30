@@ -1,0 +1,1 @@
+A => !!A && typeof A === "object" && (A instanceof rf || A instanceof Y8A || $Q9(A) || wQ9(A))

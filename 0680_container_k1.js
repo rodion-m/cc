@@ -1,0 +1,1 @@
+class $k1 extends aI {}

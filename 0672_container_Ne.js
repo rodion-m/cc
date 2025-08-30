@@ -1,0 +1,1 @@
+class Ne extends aI {}

@@ -1,0 +1,1 @@
+class Lk1 extends aI {}

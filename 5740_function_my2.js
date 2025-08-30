@@ -1,0 +1,1 @@
+function my2(A) {}

@@ -1,0 +1,1 @@
+s1 => s1.type === "user" && !s1.isMeta && !s1.toolUseResult

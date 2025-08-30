@@ -1,0 +1,1 @@
+async A => new Uint8Array(await new Response(A).arrayBuffer())

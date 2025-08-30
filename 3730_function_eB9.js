@@ -1,0 +1,1 @@
+A => A.length !== 0 && !A.startsWith(".")

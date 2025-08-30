@@ -1,0 +1,3 @@
+isReady() {
+    return this.ready;
+  }

@@ -1,0 +1,3 @@
+getPaginatedItems() {
+    return this.data ?? [];
+  }

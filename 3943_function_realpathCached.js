@@ -1,0 +1,3 @@
+realpathCached() {
+    return this.#j;
+  }

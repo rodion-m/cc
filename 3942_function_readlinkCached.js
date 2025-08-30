@@ -1,0 +1,3 @@
+readlinkCached() {
+    return this.#$;
+  }

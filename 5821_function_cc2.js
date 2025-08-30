@@ -1,0 +1,3 @@
+function cc2(A) {
+  return A.replace(/[^A-Za-z0-9\-._~!$&'()*+,;=:@]+/g, encodeURIComponent);
+}

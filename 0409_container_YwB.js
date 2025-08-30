@@ -1,0 +1,1 @@
+class YwB extends Yw0 {}

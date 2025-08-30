@@ -1,0 +1,1 @@
+class Nk1 extends aI {}

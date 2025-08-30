@@ -1,0 +1,1 @@
+A => B => !B.startsWith(".") && B.endsWith(A)

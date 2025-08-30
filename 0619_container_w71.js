@@ -1,0 +1,1 @@
+class w71 extends F4 {}

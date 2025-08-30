@@ -1,0 +1,1 @@
+A => A.path === "permissions.additionalDirectories" && A.code === "invalid_type"

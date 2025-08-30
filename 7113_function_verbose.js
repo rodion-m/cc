@@ -1,0 +1,3 @@
+verbose(A, ...B) {
+    return;
+  }

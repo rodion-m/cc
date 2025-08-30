@@ -1,0 +1,1 @@
+A => `Property 'weight' in key '${A}' must be a positive integer`

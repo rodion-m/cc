@@ -1,0 +1,3 @@
+deepPartial() {
+    return wi(this);
+  }

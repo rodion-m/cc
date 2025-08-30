@@ -1,0 +1,1 @@
+A => gY9.has(QZ.extname(A).slice(1).toLowerCase())

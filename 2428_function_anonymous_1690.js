@@ -1,0 +1,32 @@
+(kB7, G2B) => {
+  G2B.exports = {
+    $ref: UAB(),
+    allOf: $AB(),
+    anyOf: qAB(),
+    $comment: LAB(),
+    const: OAB(),
+    contains: TAB(),
+    dependencies: SAB(),
+    enum: yAB(),
+    format: _AB(),
+    if: vAB(),
+    items: fAB(),
+    maximum: QD0(),
+    minimum: QD0(),
+    maxItems: ZD0(),
+    minItems: ZD0(),
+    maxLength: GD0(),
+    minLength: GD0(),
+    maxProperties: YD0(),
+    minProperties: YD0(),
+    multipleOf: cAB(),
+    not: pAB(),
+    oneOf: nAB(),
+    pattern: sAB(),
+    properties: oAB(),
+    propertyNames: eAB(),
+    required: B2B(),
+    uniqueItems: Z2B(),
+    validate: AD0()
+  };
+}

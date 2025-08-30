@@ -1,0 +1,1 @@
+class FN extends Error {}

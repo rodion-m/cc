@@ -1,0 +1,1 @@
+W => W.message.content.some(J => J.type === "tool_use" && J.id === Y.id)

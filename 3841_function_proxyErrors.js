@@ -1,0 +1,1 @@
+proxyErrors(A) {}

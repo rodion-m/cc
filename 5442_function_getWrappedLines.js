@@ -1,0 +1,3 @@
+getWrappedLines() {
+    return this.wrappedLines;
+  }

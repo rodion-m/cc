@@ -1,0 +1,3 @@
+function Gd() {
+  return null;
+}

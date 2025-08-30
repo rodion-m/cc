@@ -1,0 +1,1 @@
+N => N.type === "command" || N.type === "callback"

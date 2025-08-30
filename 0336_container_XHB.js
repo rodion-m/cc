@@ -1,0 +1,1 @@
+class XHB extends Q11 {}

@@ -1,0 +1,1 @@
+class CK0 extends SP {}

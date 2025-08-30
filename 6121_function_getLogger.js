@@ -1,0 +1,3 @@
+getLogger() {
+    return this.logCallback;
+  }

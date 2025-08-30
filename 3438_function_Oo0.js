@@ -1,0 +1,1 @@
+A => new Uint8Array(A.buffer, A.byteOffset, A.byteLength)

@@ -1,0 +1,1 @@
+A => A instanceof Blob && "name" in A

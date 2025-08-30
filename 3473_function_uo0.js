@@ -1,0 +1,1 @@
+(A, B, Q) => Q || A.length === 0 || B.length === 0 ? [...A, ...B] : [...A.slice(0, -1), `${A.at(-1)}${B[0]}`, ...B.slice(1)]

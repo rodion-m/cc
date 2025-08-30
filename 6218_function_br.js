@@ -1,0 +1,3 @@
+br(A) {
+    return "<br>";
+  }

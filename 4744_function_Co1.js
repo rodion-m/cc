@@ -1,0 +1,1 @@
+A => typeof A === "object" && A !== null && !(A instanceof RegExp)

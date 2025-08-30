@@ -1,0 +1,3 @@
+function ssB() {
+  return false;
+}

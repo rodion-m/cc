@@ -1,0 +1,1 @@
+A => A instanceof Set ? A.size === 0 : !A

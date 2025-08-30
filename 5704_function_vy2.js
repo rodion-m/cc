@@ -1,0 +1,1 @@
+function vy2(A) {}

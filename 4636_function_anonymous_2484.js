@@ -1,0 +1,1 @@
+A => A.path.includes("hooks") && A.code === "invalid_type"

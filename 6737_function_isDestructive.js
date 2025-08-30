@@ -1,0 +1,3 @@
+isDestructive() {
+    return false;
+  }

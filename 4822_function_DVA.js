@@ -1,0 +1,3 @@
+function DVA() {
+  return "external";
+}

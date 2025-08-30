@@ -1,0 +1,1 @@
+A => new Set(A.filter(B => B.type === "assistant" && Array.isArray(B.message.content) && B.message.content[0]?.type === "tool_use").map(B => B.message.content[0].id))

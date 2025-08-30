@@ -1,0 +1,1 @@
+A => `Pattern length exceeds max of ${A}.`

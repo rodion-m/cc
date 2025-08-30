@@ -1,0 +1,1 @@
+class ZU0 extends VG1 {}

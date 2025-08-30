@@ -1,0 +1,1 @@
+() => !process.env.DISABLE_UPGRADE_COMMAND && !Xo()

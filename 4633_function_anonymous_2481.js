@@ -1,0 +1,1 @@
+A => A.path === "cleanupPeriodDays" && A.code === "too_small" && A.expected === "0"

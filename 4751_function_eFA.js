@@ -1,0 +1,1 @@
+A => rFA(X6.normalize(rFA(A)))

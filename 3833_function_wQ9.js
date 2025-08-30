@@ -1,0 +1,1 @@
+A => !!A && typeof A === "object" && A instanceof ds1 && typeof A.write === "function" && typeof A.end === "function"

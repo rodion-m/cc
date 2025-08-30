@@ -1,0 +1,1 @@
+class Z extends sG1.Client {}

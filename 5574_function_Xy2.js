@@ -1,0 +1,1 @@
+A => new Promise(B => setTimeout(B, A))

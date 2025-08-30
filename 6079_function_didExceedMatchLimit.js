@@ -1,0 +1,3 @@
+didExceedMatchLimit() {
+    return this.exceededMatchLimit;
+  }

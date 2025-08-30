@@ -1,0 +1,1 @@
+A => `Invalid value for key ${A}`

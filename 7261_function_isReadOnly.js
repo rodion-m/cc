@@ -1,0 +1,3 @@
+isReadOnly() {
+    return false;
+  }

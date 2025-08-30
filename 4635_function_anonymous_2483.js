@@ -1,0 +1,1 @@
+A => (A.path === "permissions.allow" || A.path === "permissions.deny") && A.code === "invalid_type" && A.expected === "array"

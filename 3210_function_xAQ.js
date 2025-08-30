@@ -1,0 +1,1 @@
+A => A && (JX1(A) || rH(A)) && rH(A.then) && rH(A.catch)

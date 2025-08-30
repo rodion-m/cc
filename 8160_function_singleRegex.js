@@ -1,0 +1,3 @@
+static get singleRegex() {
+    return /^(.*)$/;
+  }

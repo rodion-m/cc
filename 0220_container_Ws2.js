@@ -1,0 +1,1 @@
+class Ws2 extends SP {}

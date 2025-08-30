@@ -1,0 +1,1 @@
+A => by1.safeParse(A).success

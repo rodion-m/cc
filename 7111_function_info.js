@@ -1,0 +1,3 @@
+info(A, ...B) {
+    return;
+  }

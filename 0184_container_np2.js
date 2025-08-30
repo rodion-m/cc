@@ -1,0 +1,1 @@
+class np2 extends Set {}

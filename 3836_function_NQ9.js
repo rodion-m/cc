@@ -1,0 +1,1 @@
+A => A === "end" || A === "finish" || A === "prefinish"

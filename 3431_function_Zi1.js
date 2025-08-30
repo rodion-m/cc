@@ -1,0 +1,3 @@
+({
+  contents: A
+}) => A

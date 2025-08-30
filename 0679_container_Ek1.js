@@ -1,0 +1,1 @@
+class Ek1 extends aI {}

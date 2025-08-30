@@ -1,0 +1,1 @@
+A => zK1.some(B => A[B] !== undefined)

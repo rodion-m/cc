@@ -1,0 +1,1 @@
+A => A instanceof ArrayBuffer || !!A && typeof A === "object" && A.constructor && A.constructor.name === "ArrayBuffer" && A.byteLength >= 0

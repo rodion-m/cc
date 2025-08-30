@@ -1,0 +1,5 @@
+function LFA() {
+  return {
+    not: {}
+  };
+}

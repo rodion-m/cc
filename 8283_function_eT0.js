@@ -1,0 +1,1 @@
+A => DT5.includes(A)

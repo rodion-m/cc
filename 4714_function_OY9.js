@@ -1,0 +1,1 @@
+A => NY9.has(A.code)

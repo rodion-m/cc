@@ -1,0 +1,1 @@
+A => A instanceof VbQ && typeof A.then === "function"

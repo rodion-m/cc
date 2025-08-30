@@ -1,0 +1,1 @@
+(A, B, Q) => B.has(A) || b2B("Cannot " + Q)

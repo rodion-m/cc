@@ -1,0 +1,1 @@
+() => !process.env.DISABLE_INSTALL_GITHUB_APP_COMMAND && !Xo()

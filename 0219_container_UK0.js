@@ -1,0 +1,1 @@
+class UK0 extends SP {}

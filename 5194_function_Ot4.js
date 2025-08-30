@@ -1,0 +1,1 @@
+A => A.split(" ").map(B => B3(B))

@@ -1,0 +1,1 @@
+class BU0 extends VG1 {}

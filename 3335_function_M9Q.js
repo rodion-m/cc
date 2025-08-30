@@ -1,0 +1,1 @@
+A => P0.isFunction(A) || A === null || A === false

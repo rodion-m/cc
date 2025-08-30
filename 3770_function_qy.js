@@ -1,0 +1,1 @@
+A => A && A === Math.floor(A) && A > 0 && isFinite(A)

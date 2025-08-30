@@ -1,0 +1,1 @@
+A => Object.fromEntries(A.flatMap(B => B.type === "user" && B.message.content[0]?.type === "tool_result" ? [[B.message.content[0].tool_use_id, B.message.content[0].is_error ?? false]] : []))

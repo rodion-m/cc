@@ -1,0 +1,1 @@
+A => A.path === "permissions.defaultMode" && A.code === "invalid_enum_value"

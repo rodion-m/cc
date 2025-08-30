@@ -1,0 +1,3 @@
+array() {
+    return $$.create(this);
+  }

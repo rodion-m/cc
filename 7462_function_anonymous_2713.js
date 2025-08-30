@@ -1,0 +1,1 @@
+() => !process.env.DISABLE_MIGRATE_INSTALLER_COMMAND && !U_()

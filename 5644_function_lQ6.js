@@ -1,0 +1,1 @@
+A => A != null && typeof A === "object" && typeof A.url === "string" && typeof A.blob === "function"

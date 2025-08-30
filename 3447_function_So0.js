@@ -1,0 +1,1 @@
+A => globalThis.Buffer.from(A)

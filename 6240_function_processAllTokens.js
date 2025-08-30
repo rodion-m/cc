@@ -1,0 +1,3 @@
+processAllTokens(A) {
+    return A;
+  }

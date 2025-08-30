@@ -1,0 +1,1 @@
+class Mj1 extends SP {}

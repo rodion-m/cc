@@ -1,0 +1,3 @@
+() => ({
+    isInsideText: false
+  })

@@ -1,0 +1,3 @@
+clear() {
+    this.cache.clear();
+  }

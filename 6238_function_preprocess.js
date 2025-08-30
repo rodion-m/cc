@@ -1,0 +1,3 @@
+preprocess(A) {
+    return A;
+  }

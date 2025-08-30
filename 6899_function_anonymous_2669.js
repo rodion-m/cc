@@ -1,0 +1,1 @@
+(A = process.cwd()) => `\x1B]50;CurrentDir=${A}\x07`

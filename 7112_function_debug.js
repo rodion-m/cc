@@ -1,0 +1,3 @@
+debug(A, ...B) {
+    return;
+  }

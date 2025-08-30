@@ -1,0 +1,1 @@
+(A, B) => typeof A === "string" ? new MQ1([A], B) : Array.isArray(A) ? new MQ1(A, B) : A

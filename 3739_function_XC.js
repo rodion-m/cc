@@ -1,0 +1,1 @@
+(A, B = {}) => Object.assign({}, A, B)

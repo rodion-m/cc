@@ -1,0 +1,5 @@
+() => {
+    this.setState({
+      isFocusEnabled: false
+    });
+  }

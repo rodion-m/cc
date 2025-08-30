@@ -1,0 +1,1 @@
+A => $X1(P0.isHTMLForm(A) ? new FormData(A) : A)

@@ -1,0 +1,1 @@
+A => A != null && typeof A === "object" && typeof A.name === "string" && typeof A.lastModified === "number" && Ty2(A)

@@ -1,0 +1,1 @@
+A => A.isFile() ? C8A : A.isDirectory() ? HN : A.isSymbolicLink() ? of : A.isCharacterDevice() ? z8A : A.isBlockDevice() ? D8A : A.isSocket() ? U8A : A.isFIFO() ? H8A : KC

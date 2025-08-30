@@ -1,0 +1,1 @@
+(A, B = {}) => new FC(A, B).makeRe()

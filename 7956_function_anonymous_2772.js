@@ -1,0 +1,1 @@
+I1 => I1.message.content.filter(P1 => P1.type === "tool_use")

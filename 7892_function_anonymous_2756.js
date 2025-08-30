@@ -1,0 +1,1 @@
+A => A.opusPlanExpDefaultForDisplay !== "" && A.opusPlanExpDefaultForDisplay !== undefined

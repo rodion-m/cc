@@ -1,0 +1,3 @@
+renderToolUseMessage() {
+    return null;
+  }

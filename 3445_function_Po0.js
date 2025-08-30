@@ -1,0 +1,1 @@
+() => "resize" in ArrayBuffer.prototype

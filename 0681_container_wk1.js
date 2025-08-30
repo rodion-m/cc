@@ -1,0 +1,1 @@
+class wk1 extends aI {}

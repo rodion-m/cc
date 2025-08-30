@@ -1,0 +1,3 @@
+renderToolUseProgressMessage() {
+    return null;
+  }

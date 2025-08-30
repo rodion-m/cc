@@ -1,0 +1,3 @@
+isConcurrencySafe() {
+    return true;
+  }

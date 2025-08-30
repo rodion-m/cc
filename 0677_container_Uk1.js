@@ -1,0 +1,1 @@
+class Uk1 extends aI {}

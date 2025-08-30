@@ -1,0 +1,1 @@
+function KD0(A) {}

@@ -1,0 +1,1 @@
+A => A === ZbQ.constants.signals.SIGTERM || typeof A === "string" && A.toUpperCase() === "SIGTERM"

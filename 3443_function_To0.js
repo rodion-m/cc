@@ -1,0 +1,1 @@
+A => Ro0 ** Math.ceil(Math.log(A) / Math.log(Ro0))

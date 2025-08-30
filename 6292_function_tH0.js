@@ -1,0 +1,1 @@
+(A, B = Cy1) => `File content (${PJ(A)}) exceeds maximum allowed size (${PJ(B)}). Please use offset and limit parameters to read specific portions of the file, or use the GrepTool to search for specific content.`

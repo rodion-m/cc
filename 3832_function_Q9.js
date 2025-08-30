@@ -1,0 +1,1 @@
+A => !!A && typeof A === "object" && A instanceof ds1 && typeof A.pipe === "function" && A.pipe !== Y8A.Writable.prototype.pipe
